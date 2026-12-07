@@ -3995,7 +3995,7 @@ setTimeout(function(){loaded=true},12000);requestAnimationFrame(raf)})();</scrip
   function close(target){
     home.style.display=''; cs.hidden=true; document.body.classList.remove('case-open');
     const el=target&&document.querySelector(target);
-    jump(el?el.getBoundingClientRect().top+window.scrollY:saved);
+    jump(0); jump(el?Math.round(el.getBoundingClientRect().top):saved);
     window.dispatchEvent(new Event('resize')); window.dispatchEvent(new Event('scroll'));
   }
   document.addEventListener('click',e=>{
