@@ -126,6 +126,13 @@
   .cols.edu .col b { text-transform:none; }
   .exp h2.h-exp { margin-top:clamp(40px,5vw,72px); }
   .cols.edu { margin-bottom:0; }
+  @media (min-width:1051px){
+    .cols.edu{display:flex;flex-wrap:nowrap}
+    .cols.edu .col{flex:0 0 auto}
+    .cols.edu .col:first-child{padding-right:clamp(48px,5.5vw,100px)}
+    .cols.edu .col:last-child{padding-left:clamp(48px,5.5vw,100px)}
+    .cols.edu .col:not(:last-child)::after{right:0}
+  }
   .resume { display:inline-flex; align-items:center; gap:.5em; margin-top:clamp(24px,3.6vw,52px); padding:.4em .75em; border:1px solid #0d0d0d; border-radius:10px;
     color:#013deb; text-decoration:none; font-size:clamp(20px,2.7vw,38px); transition:background .2s,color .2s; }
   .resume:hover { background:#013deb; color:#fff; }
